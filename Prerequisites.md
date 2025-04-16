@@ -12,7 +12,7 @@ To use the Helio-integrated OrcaSlicer:
    - Import the presets for the printer and filament you’ll be using.
 
 3. **API Key Setup**  
-   - COMING SOON Get your API key from the [Helio Additive Dashboard](https://helioadditive.com) 
+   - COMING SOON Get your API key from the [Helio Additive Dashboard]() 
    - Or get your API key directly from Helio .  
    - Paste it into OrcaSlicer under:  
      `Settings >> Preferences >> API Key` (bottom of the panel)
