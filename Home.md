@@ -11,9 +11,9 @@ With this integration, you can simulate the thermal performance of your 3D print
 ## 📘 Quick Links
 
 - 🔍 [[Overview](https://github.com/Helio-Additive/OrcaSlicer/wiki/Overview)](./Overview)
-- 🛠️ [[Prerequisites]()](./Prerequisites)
-- 🚀 [[How to Use]()](./Usage)
-- ❓ [[FAQ]()](./FAQ)
+- 🛠️ [[Prerequisites](https://github.com/Helio-Additive/OrcaSlicer/wiki/Prerequisites)](./Prerequisites)
+- 🚀 [[How to Use](https://github.com/Helio-Additive/OrcaSlicer/wiki/Usage)](./Usage)
+- ❓ [[FAQ](https://github.com/Helio-Additive/OrcaSlicer/wiki/FAQ)](./FAQ)
 - 🤝 [[Contributing]()](./Contributing)
 
 ---
