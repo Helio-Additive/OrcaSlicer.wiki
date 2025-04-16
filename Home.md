@@ -10,11 +10,11 @@ With this integration, you can simulate the thermal performance of your 3D print
 
 ## 📘 Quick Links
 
-- 🔍 [[Overview](https://chatgpt.com/c/Overview)](./Overview)
-- 🛠️ [[Prerequisites](https://chatgpt.com/c/Prerequisites)](./Prerequisites)
-- 🚀 [[How to Use](https://chatgpt.com/c/Usage)](./Usage)
-- ❓ [[FAQ](https://chatgpt.com/c/FAQ)](./FAQ)
-- 🤝 [[Contributing](https://chatgpt.com/c/Contributing)](./Contributing)
+- 🔍 [[Overview](https://github.com/Helio-Additive/OrcaSlicer/wiki/Overview)](./Overview)
+- 🛠️ [[Prerequisites]()](./Prerequisites)
+- 🚀 [[How to Use]()](./Usage)
+- ❓ [[FAQ]()](./FAQ)
+- 🤝 [[Contributing]()](./Contributing)
 
 ---
 
