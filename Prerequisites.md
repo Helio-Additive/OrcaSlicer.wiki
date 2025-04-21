@@ -13,7 +13,7 @@ To use the Helio-integrated OrcaSlicer:
    - To run the simulation & 'Slice with Helio' you need to have selected a Helio supported printer & filament showing 'Helio' in the name of the printer and filament. 
 
 Troubleshooting Preset Imports: 
-   - If you don't see 'Helio' in the name of the printer and filament then try re-importing the presents
+   - If you don't see 'Helio' in the name of the printer and filament then try re-importing the presets
    - Close the app and reopen it
    - If this doesn't work, find the folder in which the presets are stored on your computer and manually copy the preset JSON files over.
 
