@@ -14,7 +14,9 @@ To use the Helio-integrated OrcaSlicer:
 
 Troubleshooting Preset Imports: 
    - If you don't see 'Helio' in the name of the printer and filament then try re-importing the presets
+   - Remember - Printer & Filament are connected - so you have to select a Helio printer to see a Helio filament
    - Close the app and reopen it
+   - If this doesn't work then try importing each profile one by one
    - If this doesn't work, find the folder in which the presets are stored on your computer and manually copy the preset JSON files over.
 
 3. **API Key Setup**  
