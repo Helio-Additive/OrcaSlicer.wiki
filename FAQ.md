@@ -23,3 +23,7 @@ A: Yes. The G-code is the direct input to our engine.
 
 **Q: What’s the mesh resolution?**  
 A: Finer than G-code resolution — sufficient to capture every process variation without excessive overhead.
+
+**Q: I can't find the Helio filaments and printers in the drop down menus**  
+A: Try importing each preset file one by one. If that doesn't work, copy the new preset JSON files into the local folder containing the presets that was part of the OrcaSlicer install.
+
